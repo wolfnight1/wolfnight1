@@ -1,16 +1,64 @@
-## Hi there 👋
+# David Cifuentes
+### Mechatronics · Automation · Embedded Systems · IoT
 
-<!--
-**wolfnight1/wolfnight1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I connect electronics, control systems and software to solve practical engineering problems. My background spans manufacturing, maintenance leadership and continuous improvement, with project work in embedded devices, operator interfaces, motion control and connected systems.
 
-Here are some ideas to get you started:
+**[Explore my engineering portfolio](https://wolfnight1.github.io/wolfnight1/)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Selected project themes — concept illustrations](assets/project-themes.png)
+
+## Selected projects
+
+### Ecomatic
+A smart dispensing product combining embedded electronics, custom PCB development, valve control and a touchscreen operator interface. Local data management and AWS services support product and media updates.
+
+**Focus:** Embedded systems · PCB development · Valve control · Python · Kivy · Redis · AWS · S3
+
+*Developed product · HMI modernization. Product demonstration supplied by the developer. Video in Spanish.*
+
+[Watch the Ecomatic product demonstration (Spanish)](https://www.youtube.com/watch?v=rrYNBxq9IxY)
+
+### Connected hydroponics
+A vertical hydroponic pilot combining ESP32 sensing and irrigation logic with local MQTT monitoring. The architecture separates embedded control from the HMI and n8n supervisory workflows.
+
+**Focus:** ESP32 · MQTT · Mosquitto · n8n · Sensors · PlatformIO
+
+*Development · firmware and simulation. Physical commissioning, interlocks and sensor calibration remain pending.*
+
+### Three-axis gantry
+A pick-and-place control project bringing together Zaber motion hardware, Python configuration, a CLICK PLC and a Weintek HMI. The design covers homing, sequences and industrial communication.
+
+**Focus:** Zaber X-MCC1 · Python · CLICK PLC · Weintek HMI · Modbus TCP · ASCII
+
+*Control architecture and implementation. Commissioning, measured performance and safety validation are not presented as verified results.*
+
+### Bolirana electronics
+An ESP32-based scoring and control project connecting physical game inputs to mobile software. Electronics documentation and Kotlin application logic cover Bluetooth messages and game-state management.
+
+**Focus:** ESP32 · Bluetooth · Kotlin · Android · Digital I/O
+
+*Electronics documentation · initial app logic. The Android interface is in development.*
+
+### Home automation
+A local Linux environment integrating Home Assistant, n8n and supporting services. The work spans automation workflows, service operation and documented backup and recovery procedures.
+
+**Focus:** Home Assistant · n8n · Debian · Linux · Python · Node.js · Docker · systemd
+
+*Local environment and recovery documentation. Full recovery on replacement hardware remains to be verified.*
+
+### Manufacturing concepts
+A concept study exploring surface finishing and edge processing for coated composite panels, including material handling, tooling, planetary finishing mechanisms and extraction requirements.
+
+**Focus:** Process research · Mechanical concepts · Material handling · Equipment requirements
+
+*Research · conceptual design. Design references represent concepts rather than a built production line.*
+
+## How I work
+
+- Connect physical hardware with usable software interfaces.
+- Design local control separately from supervisory monitoring.
+- Document system architecture, integration requirements and development stages.
+- Bring manufacturing and maintenance experience into practical automation projects.
+
+---
+This profile shares selected project summaries. Source code and implementation repositories remain private. Generated visuals are conceptual illustrations; the linked Ecomatic video presents the actual product.
