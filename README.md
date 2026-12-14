@@ -1,7 +1,9 @@
 # David Cifuentes
 ### Mechatronics · Automation · Embedded Systems · IoT
 
-I connect electronics, control systems and software to solve practical engineering problems. My background spans manufacturing, maintenance leadership and continuous improvement, with project work in embedded devices, operator interfaces, motion control and connected systems.
+Throughout my career, I have worked with manufacturing and maintenance teams on continuous improvement and PLC automation projects across the oil and gas, plastics, food manufacturing and construction sectors.
+
+Alongside my professional work, I have developed personal projects as a hobby, exploring electronics, embedded systems, home automation and IoT. I take pride in staying curious and keeping my mind active—learning, experimenting and developing practical solutions for both everyday life and industry.
 
 **[Explore my engineering portfolio](https://wolfnight1.github.io/wolfnight1/)**
 
