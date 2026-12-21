@@ -1,3 +1,5 @@
+![Mechatronics & Connected Systems — selected project illustrations](assets/project-themes.png)
+
 # David Cifuentes
 ### Mechatronics · Automation · Embedded Systems · IoT
 
@@ -6,8 +8,6 @@ Throughout my career, I have worked with manufacturing and maintenance teams on 
 Alongside my professional work, I have developed personal projects as a hobby, exploring electronics, embedded systems, home automation and IoT. I take pride in staying curious and keeping my mind active—learning, experimenting and developing practical solutions for both everyday life and industry.
 
 **[Explore my engineering portfolio](https://wolfnight1.github.io/wolfnight1/)**
-
-![Selected project themes — concept illustrations](assets/project-themes.png)
 
 ## Selected projects
 
