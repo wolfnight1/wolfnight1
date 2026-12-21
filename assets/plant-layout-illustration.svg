@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680" role="img" aria-labelledby="title desc">
+<title id="title">Illustrative plant layout</title><desc id="desc">A conceptual facility floor plan showing production, quality, storage and support areas. It does not represent a specific facility.</desc>
+<defs>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#087f88" stroke-opacity=".13" stroke-width="1"/></pattern>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V8" stroke="#087f88" stroke-opacity=".2" stroke-width="2"/></pattern>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#ef8c35"/></marker>
+</defs>
+<rect width="1000" height="680" fill="#f6f8f7"/><rect x="20" y="20" width="960" height="640" rx="14" fill="url(#grid)" stroke="#dbe5e5"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#102938">
+<text x="48" y="60" font-size="16" font-weight="700" letter-spacing="3">PLANT ENGINEERING</text><text x="48" y="84" font-size="12" fill="#576b73" letter-spacing="2">ILLUSTRATIVE FACILITY LAYOUT</text>
+<path d="M48 104H952" stroke="#dbe5e5" stroke-width="2"/>
+<g stroke="#087f88" stroke-width="1.5" fill="none"><path d="M100 143V121M900 143V121M100 129H900M95 134L105 124M895 134L905 124"/><path d="M925 158H948M925 550H948M940 158V550M935 163L945 153M935 555L945 545"/></g>
+<rect x="100" y="158" width="800" height="392" fill="#fff" stroke="#102938" stroke-width="5"/>
+<path d="M282 158V550M723 158V550M100 306H282M723 337H900" stroke="#102938" stroke-width="4"/>
+<rect x="108" y="166" width="166" height="132" fill="url(#hatch)" stroke="#087f88" stroke-width="1.5"/>
+<rect x="108" y="314" width="166" height="228" fill="#dbe5e5" fill-opacity=".55" stroke="#087f88" stroke-width="1.5"/>
+<rect x="291" y="166" width="423" height="376" fill="#087f88" fill-opacity=".045" stroke="#087f88" stroke-width="1.5"/>
+<rect x="731" y="166" width="161" height="163" fill="#087f88" fill-opacity=".09" stroke="#087f88" stroke-width="1.5"/>
+<rect x="731" y="345" width="161" height="197" fill="url(#hatch)" stroke="#087f88" stroke-width="1.5"/>
+<g font-size="14" font-weight="700" fill="#102938"><text x="120" y="190">Storage</text><text x="120" y="339">Receiving</text><text x="307" y="190">Production area</text><text x="743" y="190">Quality</text><text x="743" y="369">Support</text></g>
+<g fill="#dbe5e5" stroke="#087f88" stroke-width="2"><rect x="125" y="206" width="48" height="30" rx="3"/><rect x="183" y="206" width="72" height="30" rx="3"/><rect x="125" y="246" width="130" height="30" rx="3"/>
+<rect x="125" y="359" width="130" height="39" rx="3"/><rect x="125" y="415" width="130" height="39" rx="3"/><rect x="125" y="472" width="130" height="39" rx="3"/>
+<rect x="751" y="211" width="120" height="39" rx="3"/><rect x="751" y="268" width="120" height="37" rx="3"/>
+<rect x="750" y="390" width="121" height="50" rx="3"/><rect x="750" y="457" width="121" height="60" rx="3"/></g>
+<g fill="#fff" stroke="#102938" stroke-width="2"><rect x="310" y="229" width="382" height="54" rx="4"/><rect x="310" y="342" width="382" height="54" rx="4"/><rect x="310" y="455" width="382" height="54" rx="4"/></g>
+<g stroke="#087f88" stroke-width="2" fill="#087f88" fill-opacity=".13"><rect x="320" y="235" width="52" height="42" rx="3"/><rect x="382" y="235" width="52" height="42" rx="3"/><rect x="444" y="235" width="52" height="42" rx="3"/><rect x="506" y="235" width="52" height="42" rx="3"/><rect x="568" y="235" width="52" height="42" rx="3"/><rect x="630" y="235" width="52" height="42" rx="3"/><rect x="320" y="348" width="52" height="42" rx="3"/><rect x="382" y="348" width="52" height="42" rx="3"/><rect x="444" y="348" width="52" height="42" rx="3"/><rect x="506" y="348" width="52" height="42" rx="3"/><rect x="568" y="348" width="52" height="42" rx="3"/><rect x="630" y="348" width="52" height="42" rx="3"/><rect x="320" y="461" width="52" height="42" rx="3"/><rect x="382" y="461" width="52" height="42" rx="3"/><rect x="444" y="461" width="52" height="42" rx="3"/><rect x="506" y="461" width="52" height="42" rx="3"/><rect x="568" y="461" width="52" height="42" rx="3"/><rect x="630" y="461" width="52" height="42" rx="3"/></g>
+<g fill="none" stroke="#ef8c35" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"><path d="M303 310H699"/><path d="M699 422H303"/></g>
+<g fill="#576b73" font-size="11" letter-spacing="1"><text x="311" y="221">LINE A</text><text x="311" y="335">LINE B</text><text x="311" y="449">LINE C</text></g>
+<path d="M100 550H900" stroke="#102938" stroke-width="5"/>
+<g font-size="12" fill="#576b73"><rect x="48" y="593" width="18" height="12" fill="#087f88" fill-opacity=".2" stroke="#087f88"/><text x="74" y="604">Work areas</text><path d="M180 599H210" stroke="#ef8c35" stroke-width="3" marker-end="url(#arrow)"/><text x="222" y="604">Material flow</text><text x="952" y="632" text-anchor="end" letter-spacing="1">CONCEPT · NOT TO SCALE</text></g>
+</g></svg>
