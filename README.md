@@ -48,6 +48,22 @@ A local Linux environment integrating Home Assistant, n8n and supporting service
 
 *Local environment and recovery documentation. Full recovery on replacement hardware remains to be verified.*
 
+### Automated OSB–EPS panel production line
+An engineering study for an automated line producing non-structural composite panels from OSB and expanded polystyrene (EPS) foam. The concept uses three vacuum pick-and-place stations and scissor lifts for OSB feeding, EPS placement and finished-panel stacking, with an overhead nozzle frame and a compression roller between them.
+
+- Structural calculations for steel support frames.
+- Material and equipment selection.
+- Capital cost estimates and project budgeting.
+- Mechanical and electrical design of the production line.
+- PLC control and automation design.
+- Research and development, including process feasibility.
+
+![Concept illustration of the complete OSB–EPS panel production line](assets/osb-eps-production-line.png)
+
+![Concept illustration of the adhesive nozzles, EPS pick-and-place and compression roller](assets/osb-eps-gantry-detail.png)
+
+*Engineering study and conceptual design. Images are generated illustrations of the proposed equipment.*
+
 ### Manufacturing concepts
 A concept study exploring surface finishing and edge processing for coated composite panels, including material handling, tooling, planetary finishing mechanisms and extraction requirements.
 
