@@ -72,7 +72,7 @@ Selected engineering work spanning facility planning, safety documentation and q
 
 - Designed the complete plant layout.
 - Contributed drawings and documentation to the Fire Safety Plan.
-- Developed quality control documentation for material control and IPS.
+- Developed quality control documentation for material control and EPS.
 - Designed a testing machine for flexural and compression tests.
 
 ### Manufacturing concepts
