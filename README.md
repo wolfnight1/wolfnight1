@@ -67,13 +67,15 @@ A completed automated production line for non-structural composite panels made f
 
 *Completed production line. Images are generated concept illustrations of the equipment.*
 
-### Plant engineering and quality control
-Selected engineering work spanning facility planning, safety documentation and quality testing.
+### Plant engineering, quality and continuous improvement
+Selected engineering work spanning facility planning, safety documentation, quality testing and production improvement.
 
 - Designed the complete plant layout.
 - Contributed drawings and documentation to the Fire Safety Plan.
 - Developed quality control documentation for material control and EPS.
 - Designed a testing machine for flexural and compression tests.
+- Led continuous improvement initiatives.
+- Analyzed production KPIs to identify bottlenecks and investigate production issues.
 
 ### Manufacturing concepts
 A concept study exploring surface finishing and edge processing for coated composite panels, including material handling, tooling, planetary finishing mechanisms and extraction requirements.
