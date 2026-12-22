@@ -67,6 +67,21 @@ A completed automated production line for non-structural composite panels made f
 
 *Completed production line. Images are generated concept illustrations of the equipment.*
 
+### Automated silo routing
+
+Implemented PLC and HMI control for material routing across twelve silos. Six handle white material and six handle gray material. Material enters at the top, rests for approximately two days and discharges from the bottom toward the block mold.
+
+- Designed the electrical control panel and programmed the Rockwell CompactLogix PLC.
+- Integrated operator selection through the HMI and silo full feedback from sensors.
+- Implemented a pneumatic cylinder actuated diverter.
+- Reduced silo selection time and the need for operators to climb to the silo area.
+
+**Focus:** Rockwell CompactLogix · PLC / HMI · Pneumatics · Electrical design
+
+*Implemented. The schematic is conceptual and simplifies the piping. Time savings were not quantified.*
+
+![Concept schematic of automated silo routing](assets/silo-routing.svg)
+
 ### Plant engineering, quality and continuous improvement
 Selected engineering work spanning facility planning, safety documentation, quality testing and production improvement.
 
