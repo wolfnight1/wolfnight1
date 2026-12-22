@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1060" role="img" aria-labelledby="title desc">
+<title id="title">Automated silo routing</title>
+<desc id="desc">Conceptual process schematic. A pre-expander feeds twelve silos in two groups of six, white and gray material. Material enters at the top and discharges from the bottom toward the block mold. An HMI and CompactLogix PLC control a pneumatic diverter using silo full feedback.</desc>
+<defs>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#0b7781" stroke-opacity=".065"/></pattern>
+  <linearGradient id="white" x1="0" x2="1"><stop stop-color="#e4eef0"/><stop offset=".48" stop-color="#fff"/><stop offset="1" stop-color="#cbdde0"/></linearGradient>
+  <linearGradient id="gray" x1="0" x2="1"><stop stop-color="#718894"/><stop offset=".48" stop-color="#b9c6cc"/><stop offset="1" stop-color="#667c88"/></linearGradient>
+  <marker id="flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#177e88"/></marker>
+  <marker id="signal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#d17831"/></marker>
+</defs>
+<rect width="1600" height="1060" fill="#f5f8f7"/><rect x="24" y="24" width="1552" height="1012" rx="22" fill="url(#grid)" stroke="#d6e2e2" stroke-width="2"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="65" y="43" font-size="16" fill="#087680" font-weight="700" text-anchor="start">PROCESS AUTOMATION</text>
+<text x="65" y="83" font-size="39" fill="#173847" font-weight="700" text-anchor="start">Automated silo routing</text>
+<text x="65" y="114" font-size="22" fill="#516b76" font-weight="400" text-anchor="start">Pre-expander · 12 silos · block mold</text>
+<rect x="620" y="139" width="360" height="61" rx="12" fill="#173847"/>
+<text x="800" y="165" font-size="23" fill="#fff" font-weight="700" text-anchor="middle">Pre-expander</text>
+<text x="800" y="188" font-size="16" fill="#d6eeee" font-weight="400" text-anchor="middle">Material feed</text>
+<path d="M800 200V223" stroke="#177e88" stroke-width="5" fill="none" marker-end="url(#flow)"/>
+<rect x="620" y="226" width="360" height="64" rx="12" fill="#e5f3f1" stroke="#177e88" stroke-width="2"/>
+<text x="800" y="252" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">Pneumatic diverter</text>
+<text x="800" y="275" font-size="16" fill="#516b76" font-weight="400" text-anchor="middle">Routing controlled by PLC</text>
+<rect x="50" y="337" width="725" height="343" rx="16" fill="#f9fcfb" stroke="#cbdedd" stroke-width="2"/>
+<rect x="825" y="337" width="725" height="343" rx="16" fill="#edf2f4" stroke="#cbd7db" stroke-width="2"/>
+<text x="110" y="370" font-size="21" fill="#173847" font-weight="700" text-anchor="start">WHITE MATERIAL</text>
+<text x="885" y="370" font-size="21" fill="#173847" font-weight="700" text-anchor="start">GRAY MATERIAL</text>
+<g stroke="#177e88" fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M800 290V314H80V397H744"/>
+<path d="M800 314H853V397H1517"/>
+</g><path d="M141 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<path d="M107 439V544L131 584V599H151V584L175 544V439Z" fill="url(#white)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="141" cy="439" rx="34" ry="10" fill="url(#white)" stroke="#355361" stroke-width="2.5"/>
+<path d="M115 475H167" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
+<circle cx="165" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
+<text x="141" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">01</text>
+<path d="M141 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M250 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<path d="M216 439V544L240 584V599H260V584L284 544V439Z" fill="url(#white)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="250" cy="439" rx="34" ry="10" fill="url(#white)" stroke="#355361" stroke-width="2.5"/>
+<path d="M224 475H276" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
+<circle cx="274" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
+<text x="250" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">02</text>
+<path d="M250 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M359 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<path d="M325 439V544L349 584V599H369V584L393 544V439Z" fill="url(#white)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="359" cy="439" rx="34" ry="10" fill="url(#white)" stroke="#355361" stroke-width="2.5"/>
+<path d="M333 475H385" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
+<circle cx="383" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
+<text x="359" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">03</text>
+<path d="M359 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M468 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<path d="M434 439V544L458 584V599H478V584L502 544V439Z" fill="url(#white)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="468" cy="439" rx="34" ry="10" fill="url(#white)" stroke="#355361" stroke-width="2.5"/>
+<path d="M442 475H494" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
+<circle cx="492" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
+<text x="468" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">04</text>
+<path d="M468 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M577 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<path d="M543 439V544L567 584V599H587V584L611 544V439Z" fill="url(#white)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="577" cy="439" rx="34" ry="10" fill="url(#white)" stroke="#355361" stroke-width="2.5"/>
+<path d="M551 475H603" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
+<circle cx="601" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
+<text x="577" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">05</text>
+<path d="M577 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M686 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<path d="M652 439V544L676 584V599H696V584L720 544V439Z" fill="url(#white)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="686" cy="439" rx="34" ry="10" fill="url(#white)" stroke="#355361" stroke-width="2.5"/>
+<path d="M660 475H712" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
+<circle cx="710" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
+<text x="686" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">06</text>
+<path d="M686 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M141 638H686" stroke="#177e88" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M913 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<path d="M879 439V544L903 584V599H923V584L947 544V439Z" fill="url(#gray)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="913" cy="439" rx="34" ry="10" fill="url(#gray)" stroke="#355361" stroke-width="2.5"/>
+<path d="M887 475H939" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
+<circle cx="937" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
+<text x="913" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">07</text>
+<path d="M913 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M1022 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<path d="M988 439V544L1012 584V599H1032V584L1056 544V439Z" fill="url(#gray)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="1022" cy="439" rx="34" ry="10" fill="url(#gray)" stroke="#355361" stroke-width="2.5"/>
+<path d="M996 475H1048" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
+<circle cx="1046" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
+<text x="1022" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">08</text>
+<path d="M1022 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M1131 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<path d="M1097 439V544L1121 584V599H1141V584L1165 544V439Z" fill="url(#gray)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="1131" cy="439" rx="34" ry="10" fill="url(#gray)" stroke="#355361" stroke-width="2.5"/>
+<path d="M1105 475H1157" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
+<circle cx="1155" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
+<text x="1131" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">09</text>
+<path d="M1131 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M1240 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<path d="M1206 439V544L1230 584V599H1250V584L1274 544V439Z" fill="url(#gray)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="1240" cy="439" rx="34" ry="10" fill="url(#gray)" stroke="#355361" stroke-width="2.5"/>
+<path d="M1214 475H1266" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
+<circle cx="1264" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
+<text x="1240" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">10</text>
+<path d="M1240 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M1349 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<path d="M1315 439V544L1339 584V599H1359V584L1383 544V439Z" fill="url(#gray)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="1349" cy="439" rx="34" ry="10" fill="url(#gray)" stroke="#355361" stroke-width="2.5"/>
+<path d="M1323 475H1375" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
+<circle cx="1373" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
+<text x="1349" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">11</text>
+<path d="M1349 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M1458 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<path d="M1424 439V544L1448 584V599H1468V584L1492 544V439Z" fill="url(#gray)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="1458" cy="439" rx="34" ry="10" fill="url(#gray)" stroke="#355361" stroke-width="2.5"/>
+<path d="M1432 475H1484" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
+<circle cx="1482" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
+<text x="1458" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">12</text>
+<path d="M1458 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M913 638H1458" stroke="#177e88" stroke-width="5" fill="none" stroke-linecap="round"/><g stroke="#177e88" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M414 638V706H725V748" marker-end="url(#flow)"/>
+<path d="M1186 638V706H875V748" marker-end="url(#flow)"/>
+</g>
+<text x="110" y="666" font-size="16" fill="#516b76" font-weight="400" text-anchor="start">Bottom discharge</text>
+<text x="885" y="666" font-size="16" fill="#516b76" font-weight="400" text-anchor="start">Bottom discharge</text>
+<rect x="610" y="752" width="380" height="67" rx="12" fill="#173847"/>
+<text x="800" y="781" font-size="24" fill="#fff" font-weight="700" text-anchor="middle">Block mold</text>
+<text x="800" y="805" font-size="16" fill="#d6eeee" font-weight="400" text-anchor="middle">Block molding machine</text>
+<rect x="50" y="846" width="1500" height="161" rx="16" fill="#e5f2f0" stroke="#c4dcda" stroke-width="2"/>
+<text x="76" y="878" font-size="17" fill="#087680" font-weight="700" text-anchor="start">CONTROL &amp; FEEDBACK</text>
+<g fill="#fff" stroke="#abc9c9" stroke-width="2">
+<rect x="100" y="895" width="300" height="86" rx="10"/>
+<rect x="580" y="895" width="400" height="86" rx="10"/>
+<rect x="1180" y="895" width="320" height="86" rx="10"/>
+</g>
+<text x="250" y="928" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">HMI</text>
+<text x="250" y="954" font-size="17" fill="#516b76" font-weight="400" text-anchor="middle">Operator selects silo</text>
+<text x="780" y="928" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">Rockwell CompactLogix</text>
+<text x="780" y="954" font-size="17" fill="#516b76" font-weight="400" text-anchor="middle">Receives silo full feedback</text>
+<text x="1340" y="928" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">Pneumatic cylinder</text>
+<text x="1340" y="954" font-size="17" fill="#516b76" font-weight="400" text-anchor="middle">Actuates diverter</text>
+<g stroke="#d17831" stroke-width="3" stroke-dasharray="9 7" fill="none" marker-end="url(#signal)"><path d="M400 938H575"/><path d="M980 938H1175"/></g>
+<text x="65" y="1029" font-size="16" fill="#516b76" font-weight="400" text-anchor="start">Concept schematic · piping simplified · teal lines show material flow · dashed lines show control signals</text>
+</g></svg>
