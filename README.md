@@ -7,7 +7,7 @@ Throughout my career, I have worked with manufacturing and maintenance teams on 
 
 Alongside my professional work, I have developed personal projects as a hobby, exploring electronics, embedded systems, home automation and IoT. I take pride in staying curious and keeping my mind active—learning, experimenting and developing practical solutions for both everyday life and industry.
 
-**[Explore my engineering portfolio](https://wolfnight1.github.io/wolfnight1/)**
+**[Explore my engineering portfolio](https://wolfnight1.github.io/wolfnight1/)** · **[Download Project Engineer résumé (PDF)](assets/David_Cifuentes_Project_Engineer_Resume.pdf)**
 
 ## Selected projects
 

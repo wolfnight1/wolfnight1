@@ -213,3 +213,14 @@ dialog::backdrop { background:rgba(16,41,56,.58); backdrop-filter:blur(3px) }
   @keyframes mesh-drift { from { transform:rotate(-5deg) } to { transform:rotate(5deg) } }
 }
 @media(max-width:760px) { .hero:after { width:90vw; left:-34vw; top:4%; opacity:.09 } }
+
+.resume-section { padding-bottom:0; }
+.resume-card { display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:clamp(18px,3vw,40px); padding:clamp(24px,4vw,54px); border:1px solid var(--line); border-radius:var(--radius); background:linear-gradient(120deg,rgba(8,127,136,.08),white 62%); box-shadow:var(--shadow); }
+.resume-icon { display:grid; place-items:center; width:70px; height:70px; border-radius:18px; color:var(--teal); background:rgba(8,127,136,.10); }
+.resume-icon svg { width:34px; height:34px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
+.resume-copy h2 { font-size:clamp(27px,3vw,42px); margin:8px 0; }
+.resume-copy p { color:var(--muted); max-width:650px; }
+.resume-meta { display:inline-block; margin-top:12px; color:var(--teal); font-size:12px; font-weight:700; letter-spacing:.5px; }
+.resume-actions { display:flex; flex-wrap:wrap; gap:10px; }
+@media(max-width:1050px) { .resume-card { grid-template-columns:auto minmax(0,1fr); } .resume-actions { grid-column:2; } }
+@media(max-width:600px) { .resume-card { grid-template-columns:1fr; } .resume-icon { width:50px; height:50px; border-radius:12px; } .resume-icon svg { width:26px; height:26px; } .resume-actions { grid-column:1; } }
