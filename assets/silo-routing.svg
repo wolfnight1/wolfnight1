@@ -1,126 +1,179 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1060" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1800 1245" role="img" aria-labelledby="title desc">
 <title id="title">Automated silo routing</title>
-<desc id="desc">Conceptual process schematic. A pre-expander feeds twelve silos in two groups of six, white and gray material. Material enters at the top and discharges from the bottom toward the block mold. An HMI and CompactLogix PLC control a pneumatic diverter using silo full feedback.</desc>
+<desc id="desc">Conceptual schematic of twelve silos, six for white material and six for gray. Each silo has an individually controlled pneumatic inlet valve and outlet valve, plus a high-level and a low-level sensor. HMI and CompactLogix PLC provide control and feedback.</desc>
 <defs>
-  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#0b7781" stroke-opacity=".065"/></pattern>
-  <linearGradient id="white" x1="0" x2="1"><stop stop-color="#e4eef0"/><stop offset=".48" stop-color="#fff"/><stop offset="1" stop-color="#cbdde0"/></linearGradient>
-  <linearGradient id="gray" x1="0" x2="1"><stop stop-color="#718894"/><stop offset=".48" stop-color="#b9c6cc"/><stop offset="1" stop-color="#667c88"/></linearGradient>
-  <marker id="flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#177e88"/></marker>
-  <marker id="signal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#d17831"/></marker>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#0b7781" stroke-opacity=".065"/></pattern>
+<linearGradient id="white"><stop stop-color="#d9e6e9"/><stop offset=".48" stop-color="#fff"/><stop offset="1" stop-color="#c4d7da"/></linearGradient>
+<linearGradient id="gray"><stop stop-color="#718894"/><stop offset=".48" stop-color="#b9c6cc"/><stop offset="1" stop-color="#667c88"/></linearGradient>
+<marker id="flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#177e88"/></marker>
+<marker id="signal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#bd6828"/></marker>
+<g id="valve" stroke="#96501f" stroke-width="2" stroke-linejoin="round"><path d="M-13 -8L13 8V-8L-13 8Z" fill="#f5ab61"/><path d="M0 -8V-15H13" fill="none"/><rect x="13" y="-20" width="13" height="10" rx="2" fill="#f5ab61"/></g>
+<g id="sensor"><circle r="7" fill="#2878bd" stroke="#fff" stroke-width="2"/><circle r="2" fill="#fff"/></g>
 </defs>
-<rect width="1600" height="1060" fill="#f5f8f7"/><rect x="24" y="24" width="1552" height="1012" rx="22" fill="url(#grid)" stroke="#d6e2e2" stroke-width="2"/>
+<rect width="1800" height="1245" fill="#f5f8f7"/><rect x="24" y="24" width="1752" height="1197" rx="22" fill="url(#grid)" stroke="#d6e2e2" stroke-width="2"/>
 <g font-family="Segoe UI, Arial, sans-serif">
-<text x="65" y="43" font-size="16" fill="#087680" font-weight="700" text-anchor="start">PROCESS AUTOMATION</text>
-<text x="65" y="83" font-size="39" fill="#173847" font-weight="700" text-anchor="start">Automated silo routing</text>
-<text x="65" y="114" font-size="22" fill="#516b76" font-weight="400" text-anchor="start">Pre-expander · 12 silos · block mold</text>
-<rect x="620" y="139" width="360" height="61" rx="12" fill="#173847"/>
-<text x="800" y="165" font-size="23" fill="#fff" font-weight="700" text-anchor="middle">Pre-expander</text>
-<text x="800" y="188" font-size="16" fill="#d6eeee" font-weight="400" text-anchor="middle">Material feed</text>
-<path d="M800 200V223" stroke="#177e88" stroke-width="5" fill="none" marker-end="url(#flow)"/>
-<rect x="620" y="226" width="360" height="64" rx="12" fill="#e5f3f1" stroke="#177e88" stroke-width="2"/>
-<text x="800" y="252" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">Pneumatic diverter</text>
-<text x="800" y="275" font-size="16" fill="#516b76" font-weight="400" text-anchor="middle">Routing controlled by PLC</text>
-<rect x="50" y="337" width="725" height="343" rx="16" fill="#f9fcfb" stroke="#cbdedd" stroke-width="2"/>
-<rect x="825" y="337" width="725" height="343" rx="16" fill="#edf2f4" stroke="#cbd7db" stroke-width="2"/>
-<text x="110" y="370" font-size="21" fill="#173847" font-weight="700" text-anchor="start">WHITE MATERIAL</text>
-<text x="885" y="370" font-size="21" fill="#173847" font-weight="700" text-anchor="start">GRAY MATERIAL</text>
-<g stroke="#177e88" fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
-<path d="M800 290V314H80V397H744"/>
-<path d="M800 314H853V397H1517"/>
-</g><path d="M141 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
-<path d="M107 439V544L131 584V599H151V584L175 544V439Z" fill="url(#white)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
-<ellipse cx="141" cy="439" rx="34" ry="10" fill="url(#white)" stroke="#355361" stroke-width="2.5"/>
-<path d="M115 475H167" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
-<circle cx="165" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
-<text x="141" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">01</text>
-<path d="M141 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M250 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
-<path d="M216 439V544L240 584V599H260V584L284 544V439Z" fill="url(#white)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
-<ellipse cx="250" cy="439" rx="34" ry="10" fill="url(#white)" stroke="#355361" stroke-width="2.5"/>
-<path d="M224 475H276" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
-<circle cx="274" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
-<text x="250" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">02</text>
-<path d="M250 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M359 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
-<path d="M325 439V544L349 584V599H369V584L393 544V439Z" fill="url(#white)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
-<ellipse cx="359" cy="439" rx="34" ry="10" fill="url(#white)" stroke="#355361" stroke-width="2.5"/>
-<path d="M333 475H385" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
-<circle cx="383" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
-<text x="359" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">03</text>
-<path d="M359 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M468 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
-<path d="M434 439V544L458 584V599H478V584L502 544V439Z" fill="url(#white)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
-<ellipse cx="468" cy="439" rx="34" ry="10" fill="url(#white)" stroke="#355361" stroke-width="2.5"/>
-<path d="M442 475H494" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
-<circle cx="492" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
-<text x="468" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">04</text>
-<path d="M468 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M577 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
-<path d="M543 439V544L567 584V599H587V584L611 544V439Z" fill="url(#white)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
-<ellipse cx="577" cy="439" rx="34" ry="10" fill="url(#white)" stroke="#355361" stroke-width="2.5"/>
-<path d="M551 475H603" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
-<circle cx="601" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
-<text x="577" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">05</text>
-<path d="M577 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M686 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
-<path d="M652 439V544L676 584V599H696V584L720 544V439Z" fill="url(#white)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
-<ellipse cx="686" cy="439" rx="34" ry="10" fill="url(#white)" stroke="#355361" stroke-width="2.5"/>
-<path d="M660 475H712" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
-<circle cx="710" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
-<text x="686" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">06</text>
-<path d="M686 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M141 638H686" stroke="#177e88" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M913 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
-<path d="M879 439V544L903 584V599H923V584L947 544V439Z" fill="url(#gray)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
-<ellipse cx="913" cy="439" rx="34" ry="10" fill="url(#gray)" stroke="#355361" stroke-width="2.5"/>
-<path d="M887 475H939" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
-<circle cx="937" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
-<text x="913" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">07</text>
-<path d="M913 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M1022 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
-<path d="M988 439V544L1012 584V599H1032V584L1056 544V439Z" fill="url(#gray)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
-<ellipse cx="1022" cy="439" rx="34" ry="10" fill="url(#gray)" stroke="#355361" stroke-width="2.5"/>
-<path d="M996 475H1048" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
-<circle cx="1046" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
-<text x="1022" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">08</text>
-<path d="M1022 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M1131 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
-<path d="M1097 439V544L1121 584V599H1141V584L1165 544V439Z" fill="url(#gray)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
-<ellipse cx="1131" cy="439" rx="34" ry="10" fill="url(#gray)" stroke="#355361" stroke-width="2.5"/>
-<path d="M1105 475H1157" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
-<circle cx="1155" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
-<text x="1131" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">09</text>
-<path d="M1131 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M1240 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
-<path d="M1206 439V544L1230 584V599H1250V584L1274 544V439Z" fill="url(#gray)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
-<ellipse cx="1240" cy="439" rx="34" ry="10" fill="url(#gray)" stroke="#355361" stroke-width="2.5"/>
-<path d="M1214 475H1266" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
-<circle cx="1264" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
-<text x="1240" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">10</text>
-<path d="M1240 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M1349 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
-<path d="M1315 439V544L1339 584V599H1359V584L1383 544V439Z" fill="url(#gray)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
-<ellipse cx="1349" cy="439" rx="34" ry="10" fill="url(#gray)" stroke="#355361" stroke-width="2.5"/>
-<path d="M1323 475H1375" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
-<circle cx="1373" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
-<text x="1349" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">11</text>
-<path d="M1349 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M1458 397V427" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
-<path d="M1424 439V544L1448 584V599H1468V584L1492 544V439Z" fill="url(#gray)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
-<ellipse cx="1458" cy="439" rx="34" ry="10" fill="url(#gray)" stroke="#355361" stroke-width="2.5"/>
-<path d="M1432 475H1484" stroke="#68818a" stroke-opacity=".4" stroke-width="1.5"/>
-<circle cx="1482" cy="464" r="5" fill="#0b7781" stroke="#fff" stroke-width="1.5"/>
-<text x="1458" y="514" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">12</text>
-<path d="M1458 599V638" fill="none" stroke="#177e88" stroke-width="4"/><path d="M913 638H1458" stroke="#177e88" stroke-width="5" fill="none" stroke-linecap="round"/><g stroke="#177e88" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round">
-<path d="M414 638V706H725V748" marker-end="url(#flow)"/>
-<path d="M1186 638V706H875V748" marker-end="url(#flow)"/>
+<text x="65" y="48" font-size="17" fill="#087680" font-weight="700" text-anchor="start">PROCESS AUTOMATION</text>
+<text x="65" y="91" font-size="40" fill="#173847" font-weight="700" text-anchor="start">Automated silo routing</text>
+<text x="65" y="122" font-size="22" fill="#516b76" font-weight="400" text-anchor="start">Pre-expander · 12 silos · block mold</text>
+<rect x="720" y="148" width="360" height="66" rx="12" fill="#173847"/>
+<text x="900" y="177" font-size="24" fill="#fff" font-weight="700" text-anchor="middle">Pre-expander</text>
+<text x="900" y="200" font-size="17" fill="#d6eeee" font-weight="400" text-anchor="middle">Material feed</text>
+<rect x="1205" y="143" width="520" height="112" rx="12" fill="#fff" stroke="#cbdedd" stroke-width="2"/>
+<use xlink:href="#valve" transform="translate(1240 176)"/>
+<text x="1280" y="182" font-size="19" fill="#173847" font-weight="600" text-anchor="start">Pneumatic valve</text>
+<use xlink:href="#sensor" transform="translate(1240 220)"/>
+<text x="1280" y="226" font-size="19" fill="#173847" font-weight="600" text-anchor="start">Level sensor</text>
+<path d="M900 214V295H80V403H840 M900 295H935V403H1720" fill="none" stroke="#177e88" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="55" y="330" width="820" height="482" rx="16" fill="#f9fcfb" stroke="#cbdedd" stroke-width="2"/>
+<rect x="925" y="330" width="820" height="482" rx="16" fill="#edf2f4" stroke="#cbd7db" stroke-width="2"/>
+<path d="M80 330V403H840 M935 330V403H1720" fill="none" stroke="#177e88" stroke-width="5" stroke-linejoin="round"/>
+<text x="110" y="370" font-size="21" fill="#173847" font-weight="700" text-anchor="start">WHITE MATERIAL · 6 SILOS</text>
+<text x="965" y="370" font-size="21" fill="#173847" font-weight="700" text-anchor="start">GRAY MATERIAL · 6 SILOS</text><path d="M150 403V460" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<use xlink:href="#valve" transform="translate(150 432)"/>
+<path d="M118 470V618L141 658V675H159V658L182 618V470Z" fill="url(#white)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="150" cy="470" rx="32" ry="9" fill="url(#white)" stroke="#355361" stroke-width="2.5"/>
+<text x="150" y="556" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">S1</text>
+<use xlink:href="#sensor" transform="translate(182 502)"/>
+<text x="192" y="507" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S1-H</text>
+<use xlink:href="#sensor" transform="translate(178 610)"/>
+<text x="189" y="615" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S1-L</text>
+<path d="M150 675V776" fill="none" stroke="#177e88" stroke-width="4"/>
+<use xlink:href="#valve" transform="translate(150 718)"/><path d="M275 403V460" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<use xlink:href="#valve" transform="translate(275 432)"/>
+<path d="M243 470V618L266 658V675H284V658L307 618V470Z" fill="url(#white)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="275" cy="470" rx="32" ry="9" fill="url(#white)" stroke="#355361" stroke-width="2.5"/>
+<text x="275" y="556" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">S2</text>
+<use xlink:href="#sensor" transform="translate(307 502)"/>
+<text x="317" y="507" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S2-H</text>
+<use xlink:href="#sensor" transform="translate(303 610)"/>
+<text x="314" y="615" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S2-L</text>
+<path d="M275 675V776" fill="none" stroke="#177e88" stroke-width="4"/>
+<use xlink:href="#valve" transform="translate(275 718)"/><path d="M400 403V460" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<use xlink:href="#valve" transform="translate(400 432)"/>
+<path d="M368 470V618L391 658V675H409V658L432 618V470Z" fill="url(#white)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="400" cy="470" rx="32" ry="9" fill="url(#white)" stroke="#355361" stroke-width="2.5"/>
+<text x="400" y="556" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">S3</text>
+<use xlink:href="#sensor" transform="translate(432 502)"/>
+<text x="442" y="507" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S3-H</text>
+<use xlink:href="#sensor" transform="translate(428 610)"/>
+<text x="439" y="615" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S3-L</text>
+<path d="M400 675V776" fill="none" stroke="#177e88" stroke-width="4"/>
+<use xlink:href="#valve" transform="translate(400 718)"/><path d="M525 403V460" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<use xlink:href="#valve" transform="translate(525 432)"/>
+<path d="M493 470V618L516 658V675H534V658L557 618V470Z" fill="url(#white)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="525" cy="470" rx="32" ry="9" fill="url(#white)" stroke="#355361" stroke-width="2.5"/>
+<text x="525" y="556" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">S4</text>
+<use xlink:href="#sensor" transform="translate(557 502)"/>
+<text x="567" y="507" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S4-H</text>
+<use xlink:href="#sensor" transform="translate(553 610)"/>
+<text x="564" y="615" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S4-L</text>
+<path d="M525 675V776" fill="none" stroke="#177e88" stroke-width="4"/>
+<use xlink:href="#valve" transform="translate(525 718)"/><path d="M650 403V460" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<use xlink:href="#valve" transform="translate(650 432)"/>
+<path d="M618 470V618L641 658V675H659V658L682 618V470Z" fill="url(#white)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="650" cy="470" rx="32" ry="9" fill="url(#white)" stroke="#355361" stroke-width="2.5"/>
+<text x="650" y="556" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">S5</text>
+<use xlink:href="#sensor" transform="translate(682 502)"/>
+<text x="692" y="507" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S5-H</text>
+<use xlink:href="#sensor" transform="translate(678 610)"/>
+<text x="689" y="615" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S5-L</text>
+<path d="M650 675V776" fill="none" stroke="#177e88" stroke-width="4"/>
+<use xlink:href="#valve" transform="translate(650 718)"/><path d="M775 403V460" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<use xlink:href="#valve" transform="translate(775 432)"/>
+<path d="M743 470V618L766 658V675H784V658L807 618V470Z" fill="url(#white)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="775" cy="470" rx="32" ry="9" fill="url(#white)" stroke="#355361" stroke-width="2.5"/>
+<text x="775" y="556" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">S6</text>
+<use xlink:href="#sensor" transform="translate(807 502)"/>
+<text x="817" y="507" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S6-H</text>
+<use xlink:href="#sensor" transform="translate(803 610)"/>
+<text x="814" y="615" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S6-L</text>
+<path d="M775 675V776" fill="none" stroke="#177e88" stroke-width="4"/>
+<use xlink:href="#valve" transform="translate(775 718)"/><path d="M150 776H775" stroke="#177e88" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M1000 403V460" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<use xlink:href="#valve" transform="translate(1000 432)"/>
+<path d="M968 470V618L991 658V675H1009V658L1032 618V470Z" fill="url(#gray)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="1000" cy="470" rx="32" ry="9" fill="url(#gray)" stroke="#355361" stroke-width="2.5"/>
+<text x="1000" y="556" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">S7</text>
+<use xlink:href="#sensor" transform="translate(1032 502)"/>
+<text x="1042" y="507" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S7-H</text>
+<use xlink:href="#sensor" transform="translate(1028 610)"/>
+<text x="1039" y="615" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S7-L</text>
+<path d="M1000 675V776" fill="none" stroke="#177e88" stroke-width="4"/>
+<use xlink:href="#valve" transform="translate(1000 718)"/><path d="M1125 403V460" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<use xlink:href="#valve" transform="translate(1125 432)"/>
+<path d="M1093 470V618L1116 658V675H1134V658L1157 618V470Z" fill="url(#gray)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="1125" cy="470" rx="32" ry="9" fill="url(#gray)" stroke="#355361" stroke-width="2.5"/>
+<text x="1125" y="556" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">S8</text>
+<use xlink:href="#sensor" transform="translate(1157 502)"/>
+<text x="1167" y="507" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S8-H</text>
+<use xlink:href="#sensor" transform="translate(1153 610)"/>
+<text x="1164" y="615" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S8-L</text>
+<path d="M1125 675V776" fill="none" stroke="#177e88" stroke-width="4"/>
+<use xlink:href="#valve" transform="translate(1125 718)"/><path d="M1250 403V460" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<use xlink:href="#valve" transform="translate(1250 432)"/>
+<path d="M1218 470V618L1241 658V675H1259V658L1282 618V470Z" fill="url(#gray)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="1250" cy="470" rx="32" ry="9" fill="url(#gray)" stroke="#355361" stroke-width="2.5"/>
+<text x="1250" y="556" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">S9</text>
+<use xlink:href="#sensor" transform="translate(1282 502)"/>
+<text x="1292" y="507" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S9-H</text>
+<use xlink:href="#sensor" transform="translate(1278 610)"/>
+<text x="1289" y="615" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S9-L</text>
+<path d="M1250 675V776" fill="none" stroke="#177e88" stroke-width="4"/>
+<use xlink:href="#valve" transform="translate(1250 718)"/><path d="M1375 403V460" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<use xlink:href="#valve" transform="translate(1375 432)"/>
+<path d="M1343 470V618L1366 658V675H1384V658L1407 618V470Z" fill="url(#gray)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="1375" cy="470" rx="32" ry="9" fill="url(#gray)" stroke="#355361" stroke-width="2.5"/>
+<text x="1375" y="556" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">S10</text>
+<use xlink:href="#sensor" transform="translate(1407 502)"/>
+<text x="1417" y="507" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S10-H</text>
+<use xlink:href="#sensor" transform="translate(1403 610)"/>
+<text x="1414" y="615" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S10-L</text>
+<path d="M1375 675V776" fill="none" stroke="#177e88" stroke-width="4"/>
+<use xlink:href="#valve" transform="translate(1375 718)"/><path d="M1500 403V460" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<use xlink:href="#valve" transform="translate(1500 432)"/>
+<path d="M1468 470V618L1491 658V675H1509V658L1532 618V470Z" fill="url(#gray)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="1500" cy="470" rx="32" ry="9" fill="url(#gray)" stroke="#355361" stroke-width="2.5"/>
+<text x="1500" y="556" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">S11</text>
+<use xlink:href="#sensor" transform="translate(1532 502)"/>
+<text x="1542" y="507" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S11-H</text>
+<use xlink:href="#sensor" transform="translate(1528 610)"/>
+<text x="1539" y="615" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S11-L</text>
+<path d="M1500 675V776" fill="none" stroke="#177e88" stroke-width="4"/>
+<use xlink:href="#valve" transform="translate(1500 718)"/><path d="M1625 403V460" stroke="#177e88" stroke-width="4" fill="none" marker-end="url(#flow)"/>
+<use xlink:href="#valve" transform="translate(1625 432)"/>
+<path d="M1593 470V618L1616 658V675H1634V658L1657 618V470Z" fill="url(#gray)" stroke="#355361" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="1625" cy="470" rx="32" ry="9" fill="url(#gray)" stroke="#355361" stroke-width="2.5"/>
+<text x="1625" y="556" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">S12</text>
+<use xlink:href="#sensor" transform="translate(1657 502)"/>
+<text x="1667" y="507" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S12-H</text>
+<use xlink:href="#sensor" transform="translate(1653 610)"/>
+<text x="1664" y="615" font-size="14" fill="#215d91" font-weight="700" text-anchor="start">S12-L</text>
+<path d="M1625 675V776" fill="none" stroke="#177e88" stroke-width="4"/>
+<use xlink:href="#valve" transform="translate(1625 718)"/><path d="M1000 776H1625" stroke="#177e88" stroke-width="5" fill="none" stroke-linecap="round"/><g stroke="#177e88" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M462 776V850H805V904" marker-end="url(#flow)"/>
+<path d="M1312 776V850H995V904" marker-end="url(#flow)"/>
 </g>
-<text x="110" y="666" font-size="16" fill="#516b76" font-weight="400" text-anchor="start">Bottom discharge</text>
-<text x="885" y="666" font-size="16" fill="#516b76" font-weight="400" text-anchor="start">Bottom discharge</text>
-<rect x="610" y="752" width="380" height="67" rx="12" fill="#173847"/>
-<text x="800" y="781" font-size="24" fill="#fff" font-weight="700" text-anchor="middle">Block mold</text>
-<text x="800" y="805" font-size="16" fill="#d6eeee" font-weight="400" text-anchor="middle">Block molding machine</text>
-<rect x="50" y="846" width="1500" height="161" rx="16" fill="#e5f2f0" stroke="#c4dcda" stroke-width="2"/>
-<text x="76" y="878" font-size="17" fill="#087680" font-weight="700" text-anchor="start">CONTROL &amp; FEEDBACK</text>
+<text x="110" y="802" font-size="15" fill="#516b76" font-weight="400" text-anchor="start">Individual inlet and outlet valves</text>
+<text x="965" y="802" font-size="15" fill="#516b76" font-weight="400" text-anchor="start">Individual inlet and outlet valves</text>
+<rect x="680" y="910" width="440" height="69" rx="12" fill="#173847"/>
+<text x="900" y="940" font-size="25" fill="#fff" font-weight="700" text-anchor="middle">Block mold</text>
+<text x="900" y="965" font-size="17" fill="#d6eeee" font-weight="400" text-anchor="middle">Block molding machine</text>
+<rect x="55" y="1002" width="1690" height="188" rx="16" fill="#e5f2f0" stroke="#c4dcda" stroke-width="2"/>
+<text x="80" y="1034" font-size="18" fill="#087680" font-weight="700" text-anchor="start">CONTROL &amp; FEEDBACK</text>
 <g fill="#fff" stroke="#abc9c9" stroke-width="2">
-<rect x="100" y="895" width="300" height="86" rx="10"/>
-<rect x="580" y="895" width="400" height="86" rx="10"/>
-<rect x="1180" y="895" width="320" height="86" rx="10"/>
+<rect x="100" y="1050" width="350" height="68" rx="10"/>
+<rect x="690" y="1050" width="420" height="68" rx="10"/>
+<rect x="1350" y="1050" width="350" height="68" rx="10"/>
+<rect x="100" y="1134" width="350" height="40" rx="10"/>
 </g>
-<text x="250" y="928" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">HMI</text>
-<text x="250" y="954" font-size="17" fill="#516b76" font-weight="400" text-anchor="middle">Operator selects silo</text>
-<text x="780" y="928" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">Rockwell CompactLogix</text>
-<text x="780" y="954" font-size="17" fill="#516b76" font-weight="400" text-anchor="middle">Receives silo full feedback</text>
-<text x="1340" y="928" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">Pneumatic cylinder</text>
-<text x="1340" y="954" font-size="17" fill="#516b76" font-weight="400" text-anchor="middle">Actuates diverter</text>
-<g stroke="#d17831" stroke-width="3" stroke-dasharray="9 7" fill="none" marker-end="url(#signal)"><path d="M400 938H575"/><path d="M980 938H1175"/></g>
-<text x="65" y="1029" font-size="16" fill="#516b76" font-weight="400" text-anchor="start">Concept schematic · piping simplified · teal lines show material flow · dashed lines show control signals</text>
+<text x="275" y="1079" font-size="22" fill="#173847" font-weight="700" text-anchor="middle">HMI</text>
+<text x="275" y="1102" font-size="17" fill="#516b76" font-weight="400" text-anchor="middle">Individual valve selection</text>
+<text x="900" y="1079" font-size="23" fill="#173847" font-weight="700" text-anchor="middle">Rockwell CompactLogix</text>
+<text x="900" y="1102" font-size="17" fill="#516b76" font-weight="400" text-anchor="middle">PLC control</text>
+<text x="1525" y="1079" font-size="22" fill="#173847" font-weight="700" text-anchor="middle">Pneumatic valves</text>
+<text x="1525" y="1102" font-size="17" fill="#516b76" font-weight="400" text-anchor="middle">12 inlet + 12 outlet</text>
+<text x="275" y="1160" font-size="17" fill="#215d91" font-weight="700" text-anchor="middle">24 high / low level sensors</text>
+<g stroke="#bd6828" stroke-width="3" stroke-dasharray="9 7" fill="none" marker-end="url(#signal)" stroke-linejoin="round">
+<path d="M450 1084H685"/><path d="M1110 1084H1345"/><path d="M450 1154H900V1123"/>
+</g>
+<text x="65" y="1224" font-size="17" fill="#516b76" font-weight="400" text-anchor="start">Concept schematic · H = high level · L = low level · piping and valve positions simplified</text>
 </g></svg>
