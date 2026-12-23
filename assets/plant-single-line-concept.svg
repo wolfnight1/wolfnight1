@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative electrical single-line diagram</title>
+  <desc id="desc">A generic supply feeds a main breaker and bus, with three protected outgoing feeders to production, utilities and auxiliary loads. No facility data is shown.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#dce5e8" stroke-width="1"/></pattern>
+    <g id="breaker"><rect x="-13" y="-17" width="26" height="34" rx="2" fill="#fff" stroke="#173849" stroke-width="2.5"/><path d="M-8 -11L8 11M8 -11L-8 11" stroke="#173849" stroke-width="2"/></g>
+  </defs>
+  <rect width="1000" height="620" rx="18" fill="#f7faf9"/>
+  <rect x="20" y="80" width="960" height="520" rx="10" fill="url(#grid)"/>
+  <path d="M34 74H966" stroke="#087f88" stroke-width="2"/>
+  <g font-family="Arial,Helvetica,sans-serif" fill="#173849">
+    <text x="36" y="42" font-size="24" font-weight="700">Electrical single-line diagram</text>
+    <text x="36" y="63" font-size="14" fill="#45616d">Generic distribution example</text>
+    <g stroke="#173849" stroke-width="3" fill="none" stroke-linejoin="round">
+      <circle cx="500" cy="128" r="22" fill="#e3f2f0"/>
+      <path d="M485 128c5-13 10-13 15 0s10 13 15 0" stroke="#087f88"/>
+      <path d="M500 150V183M500 217V287"/>
+      <path d="M185 287H815" stroke="#087f88" stroke-width="7"/>
+      <path d="M200 287V332M200 366V418M500 287V332M500 366V418M800 287V332M800 366V418"/>
+    </g>
+    <use href="#breaker" x="500" y="200"/>
+    <use href="#breaker" x="200" y="349"/>
+    <use href="#breaker" x="500" y="349"/>
+    <use href="#breaker" x="800" y="349"/>
+    <g font-size="16" fill="#45616d">
+      <text x="536" y="133">Incoming supply</text>
+      <text x="526" y="205">Main breaker</text>
+      <text x="185" y="270" fill="#087f88" font-weight="700">Distribution bus</text>
+    </g>
+    <g fill="#173849">
+      <circle cx="200" cy="287" r="5"/><circle cx="500" cy="287" r="5"/><circle cx="800" cy="287" r="5"/>
+    </g>
+    <g fill="#e3f2f0" stroke="#087f88" stroke-width="2">
+      <rect x="85" y="418" width="230" height="70" rx="8"/>
+      <rect x="385" y="418" width="230" height="70" rx="8"/>
+      <rect x="685" y="418" width="230" height="70" rx="8"/>
+    </g>
+    <g font-size="19" font-weight="700" text-anchor="middle">
+      <text x="200" y="460">Production</text><text x="500" y="460">Utilities</text><text x="800" y="460">Auxiliary loads</text>
+    </g>
+    <use href="#breaker" x="52" y="544"/>
+    <text x="76" y="549" font-size="15" fill="#45616d">Circuit breaker, simplified symbol</text>
+    <text x="964" y="580" text-anchor="end" font-size="14" fill="#45616d">Concept only · No facility ratings or identifiers</text>
+  </g>
+</svg>
