@@ -74,8 +74,8 @@
     const extra = $('dialog-extra');
     extra.replaceChildren(); extra.hidden = !p.extra;
     if (p.extra) {
-      const img = document.createElement('img'); img.src=p.extra; img.alt='Concept illustration of the complete production line'; img.className='extra-image';
-      const caption = document.createElement('p'); caption.className='caption'; caption.textContent='Generated concept illustration of the complete line.';
+      const img = document.createElement('img'); img.src=p.extra; img.alt=p.extraAlt || 'Concept illustration of the complete production line'; img.className='extra-image';
+      const caption = document.createElement('p'); caption.className='caption'; caption.textContent=p.extraCaption || 'Generated concept illustration of the complete line.';
       extra.append(img,caption);
     }
     dialog.showModal(); dialog.scrollTop = 0;
